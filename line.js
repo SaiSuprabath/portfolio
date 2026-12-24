@@ -220,21 +220,21 @@
     body.classList.toggle("plain", plain); $("plain").innerHTML = plain ? "Back<i> to the loop</i>" : "<i>Read as a </i>page"; $("plain").setAttribute("aria-pressed", plain);
     stops.forEach(function (p) { p.el.classList.remove("on"); var d = p.el.querySelector("details"); if (d) d.open = plain; if (plain) fit(p.el); }); here = null; tween = null; flip = null; flat = 1; cam.k = 0; body.classList.remove("flipping"); setWorld(plain ? 0 : world); body.classList.remove("away"); if (!plain) { scrollTo(0, 0); size(); } else scrollTo(0, 0);
   }
-  addEventListener("popstate", function () { var p = byId[location.hash.slice(1)]; if (p) return go(p, true); var w = location.hash === "#life" ? 1 : 0; if (here) home(true); else if (w !== world) turnOver(w, function () {}); });
+  addEventListener("popstate", function () { if (/^#(about|cv)$/.test(location.hash)) return; var p = byId[location.hash.slice(1)]; if (p && p === here) return; if (p) return go(p, true); var w = location.hash === "#life" ? 1 : 0; if (here) home(true); else if (w !== world) turnOver(w, function () {}); });
   addEventListener("keydown", function (e) {
-    if (body.classList.contains("plain") || /INPUT|TEXTAREA|IFRAME/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (document.querySelector("dialog[open]") || body.classList.contains("plain") || /INPUT|TEXTAREA|IFRAME/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === "ArrowRight") step(1); else if (e.key === "ArrowLeft" && here) step(-1); else if (e.key === "Escape" && here) home();
   });
   var sum = 0, quiet = 0, rest = 0;
   addEventListener("wheel", function (e) {
-    if (body.classList.contains("plain") || e.ctrlKey) return; var now = performance.now(); if (now - quiet > 180) sum = 0; var gap = now - quiet; quiet = now;
+    if (body.classList.contains("plain") || e.ctrlKey || document.querySelector("dialog[open]")) return; var now = performance.now(); if (now - quiet > 180) sum = 0; var gap = now - quiet; quiet = now;
     var el = here && here.el, d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
     if (el && Math.abs(e.deltaY) >= Math.abs(e.deltaX) && el.scrollHeight > el.clientHeight + 4 && (d > 0 ? el.scrollTop + el.clientHeight < el.scrollHeight - 2 : el.scrollTop > 2)) { rest = now + 500; return; }
     if (tween || flip) { rest = now + 350; return; } if (now < rest) { if (gap < 90) rest = Math.max(rest, now + 90); return; }
     sum += d; if (Math.abs(sum) > 70) { var dir = sum > 0 ? 1 : -1; sum = 0; if (here || dir > 0) step(dir); }
   }, { passive: true });
   var touch = null;
-  addEventListener("touchstart", function (e) { touch = e.touches.length === 1 && !(e.target.closest && e.target.closest("input,.toy canvas")) ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
+  addEventListener("touchstart", function (e) { touch = e.touches.length === 1 && !document.querySelector("dialog[open]") && !(e.target.closest && e.target.closest("input,.toy canvas")) ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
   addEventListener("touchend", function (e) { if (!touch || grab || body.classList.contains("plain")) return; var t = e.changedTouches[0], dx = t.clientX - touch[0], dy = t.clientY - touch[1]; if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.8) step(dx < 0 ? 1 : -1); });
   addEventListener("resize", function () { size(); if (here) fit(here.el); });
 

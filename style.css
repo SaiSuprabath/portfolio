@@ -151,6 +151,7 @@ input[type=range]::-moz-range-thumb { width: 24px; height: 24px; border-radius: 
 #labels .face:hover img { transform: scale(1.07); }
 #labels .face span { inset: auto auto -31px 50%; transform: translateX(-50%); color: inherit; font-weight: 550; }
 #labels .face:hover, #labels .face:focus-visible { background: none; }
+.say blockquote { font: 500 clamp(1.35rem, 1.9vw, 1.75rem)/1.25 Display, sans-serif; letter-spacing: -.015em; color: var(--purple); max-width: 19em; text-wrap: balance; }
 .wins { gap: 12px; } .say .wins { padding-top: 4px; }
 .wins b { display: block; color: var(--ink); }
 .me { align-self: end; justify-self: center; position: relative; width: min(100%, 470px); isolation: isolate; }
@@ -200,6 +201,23 @@ body:not(.plain) details[open] ~ .pic { display: none; }
 .tickets { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 14px; }
 .tickets button { min-height: 58px; padding: 9px 26px; background: radial-gradient(circle at 0 50%, transparent 9px, var(--tk, #ffe9a8) 10px) left / 51% 100% no-repeat, radial-gradient(circle at 100% 50%, transparent 9px, var(--tk, #ffe9a8) 10px) right / 51% 100% no-repeat; font-weight: 600; line-height: 1.2; transition: transform .2s; }
 .tickets button:hover { transform: rotate(-1.2deg); } .tickets button[aria-pressed=true] { --tk: var(--sun); }
+
+/* ---- about and CV ---- */
+dialog { width: min(1060px, 100vw - 32px); max-width: none; max-height: none; height: calc(100dvh - 40px); margin: 20px auto; padding: 0; border: 0; border-radius: 20px; background: #fff; color: var(--ink); overscroll-behavior: contain; --lobe: var(--purple); }
+dialog[open] { animation: rise .4s cubic-bezier(.2, .8, .2, 1) both; } dialog::backdrop { background: rgba(43, 26, 79, .55); }
+.sheet { padding: 0 clamp(20px, 5vw, 64px) 56px; } .sheet form { position: sticky; top: 0; z-index: 2; height: 0; display: flex; justify-content: flex-end; }
+.close { margin: 18px -14px 0 0; height: 44px; padding: 0 20px; border-radius: 99px; background: var(--paper); font-weight: 600; } .close:hover { background: var(--ink); color: #fff; }
+.bio { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: clamp(28px, 5vw, 60px); align-items: end; padding: 84px 0 64px; }
+.bio > img { width: 100%; height: auto; border-radius: 150px 150px 14px 14px; background: linear-gradient(#e2d6f8, #a98fdc); padding-top: 26px; display: block; }
+.bio p { margin-top: 15px; max-width: 34em; } .chips { list-style: none; padding: 0; margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px; }
+.chips a { display: flex; align-items: center; gap: 9px; padding: 9px 17px 10px 13px; border-radius: 99px; background: var(--paper); text-decoration: none; font-weight: 550; } .chips a:hover { background: var(--ink); color: #fff; }
+.chips svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cvhead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 24px; padding: 22px 0; scroll-margin-top: 44px; } .cvhead .btn { text-decoration: none; display: inline-block; margin: 4px 6px 4px 0; } .cvhead .quiet { background: var(--paper); }
+.paper { background: var(--wash); border-radius: 14px; padding: clamp(22px, 5vw, 60px); font-size: 1rem; line-height: 1.55; }
+.cvname { font: 500 clamp(1.7rem, 3vw, 2.4rem)/1.1 Display, sans-serif; letter-spacing: -.02em; } .paper .c { color: var(--soft); margin: 8px 0 18px; padding-bottom: 18px; border-bottom: 3px solid; border-image: linear-gradient(90deg, var(--ops), var(--sun), var(--ai)) 1; overflow-wrap: anywhere; }
+.paper h2 { font-size: 1.5rem; margin: 34px 0 10px; color: var(--purple); } .paper h3 { font-size: 1.05rem; font-weight: 650; margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 20px; } .paper h3 span { font-weight: 400; color: var(--soft); }
+.paper .o { color: var(--soft); } .paper ul { padding-left: 1.15em; margin-top: 6px; display: grid; gap: 5px; } .paper li::marker { color: var(--purple); } .paper p + p { margin-top: 8px; }
+@media (max-width: 760px) { dialog { width: 100vw; height: 100dvh; margin: 0; border-radius: 0; } .bio { grid-template-columns: 1fr; padding: 76px 0 40px; } .bio > img { width: 220px; } }
 
 /* ---- read as a page ---- */
 .plain .top { position: sticky; top: 0; background: var(--paper); }

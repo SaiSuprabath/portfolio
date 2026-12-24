@@ -4,5 +4,5 @@ window.SITE = {
   calendar: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2SrJCpDRaxZFgnffJ53zbxPIX1wWpKePyfiBrJ-AfG_BaBmgAL3ZY4ht-wlpmDSCyJ5yOuIdBR",
   email: "saichadalavada2027@u.northwestern.edu",
   // Used only while the link above is empty. Chicago time, weekdays, 24-hour clock.
-  times: ["18:00", "18:30", "19:00"]
+  times: ["19:00", "20:00", "21:00"]
 };

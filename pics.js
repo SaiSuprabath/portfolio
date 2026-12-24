@@ -59,6 +59,11 @@
     },
     shelf: function () { return [["The Innovator's Dilemma", 380, 40, INK, "#fff"], ["Getting to Yes", 300, 74, SUN, INK], ["Range", 340, 52, VIO, "#fff"], ["The Selfish Gene", 410, 28, OPS, "#fff"], ["The Psychology of Money", 360, 62, "#c93a1b", "#fff"]].map(function (b, i) { var y = 26 + i * 37; return r(b[2] + 40, y, b[1], 35, b[3], 4) + t(b[2] + 60, y + 23, b[0], "start", b[4]); }).join("") + p("M30 213 H570", INK, 4); },
     tabletennis: function () { return p("M64 150 H536", BLUE, 14) + p("M120 156 V214 M480 156 V214", INK, 5) + p("M300 143 V112", INK, 4) + p("M92 96 Q160 60 214 141 Q300 14 398 141 Q450 66 508 80", INK, 3, 'stroke-dasharray="1 10"') + c(508, 80, 10, SUN, EDGE) + '<g transform="rotate(24 76 108)">' + r(70, 128, 12, 34, INK, 5) + c(76, 104, 28, AI) + '</g><g transform="rotate(-24 528 92)">' + r(522, 112, 12, 34, INK, 5) + c(528, 88, 28, INK) + "</g>"; },
+    yatra: function () { // 21 people, one colour for each of the 8 states
+      var K = [AI, SUN, OPS, VIO, BLUE, "#e58fb8", "#7fc6b3", "#c98a4b"], k = 0;
+      return p("M0 204 H600", INK, 4) + rep(24, function (i) { return p("M" + (12 + i * 25) + " 204 v10", INK, 4); }) + rep(3, function (j) { var x = 8 + j * 176; return r(x, 82, 166, 96, j % 2 ? "#4e2a84" : INK, 10) + r(x, 158, 166, 8, SUN) + rep(7, function (i) { var y = i < 4 ? 98 : 128, wx = i < 4 ? x + 12 + i * 37 : x + 30 + (i - 4) * 37, c0 = K[k++ % 8]; return r(wx, y, 28, 24, "#fff", 4) + c(wx + 14, y + 11, 6, c0) + f("M" + (wx + 4) + " " + (y + 24) + " a10 8 0 0 1 20 0z", c0); }) + c(x + 34, 188, 12, INK) + c(x + 132, 188, 12, INK) + (j ? r(x - 10, 164, 10, 5, INK) : ""); }) +
+        r(526, 164, 10, 5, INK) + f("M536 178 V92 h34 q22 26 26 86z", AI) + f("M548 104 h18 q9 12 13 26 h-31z", "#fff") + c(556, 188, 12, INK) + p("M548 78 q-16 -18 -36 -10 M548 78 q-30 -40 -68 -28", LAV, 7);
+    },
     movies: function () {
       return '<path d="M196 104 L600 8 V232 L196 132z" fill="#ffcf3f" opacity=".38"/>' + r(64, 92, 116, 78, INK, 10) + f("M180 104 l22 -8 v44 l-22 -8z", INK) + c(92, 60, 34, LAV, EDGE) + c(158, 66, 26, LAV, EDGE) + [0, 1, 2, 3, 4].map(function (i) { var a = i * 1.2566; return c(92 + Math.cos(a) * 18, 60 + Math.sin(a) * 18, 5.5, INK) + c(158 + Math.cos(a) * 13, 66 + Math.sin(a) * 13, 4.5, INK); }).join("") + c(120, 130, 13, AI) + p("M96 172 L72 222 M148 172 L172 222", INK, 6) +
         f("M430 128 h84 l-12 94 h-60z", "#fff") + rep(3, function (i) { return f("M" + (442 + i * 26) + " 128 h13 l" + (-2 - i * 1.2 + 1) + " 94 h-9z", AI); }) + p("M430 128 h84 l-12 94 h-60z", INK, 3) + [[440, 120], [458, 108], [478, 114], [496, 106], [506, 121], [470, 94], [488, 92]].map(function (q) { return c(q[0], q[1], 12, "#fff", EDGE); }).join("");
@@ -71,7 +76,7 @@
   var CAP = {
     energy: "Every meter reports to one screen.", translator: "Where I sat: between the machines and the data.", defects: "Find it, lift it out, then fix the reason.", label: "Before, a sticker for every change. After, one label.",
     ideas: "53,000 hours is about 25 years of one person's full-time work.", nexus: "Five agents watch. The rest agree on one date.", agents: "The same call, handled by both versions. I look for the gap.", less: "First untangle it. Then hand it over.",
-    server: "Always on, and I can reach it from my phone.", tldr: "From my inbox to an answer.", alumni: "One program, many paths.", open: "Circles are people, squares are AI agents. One plan for both.", shelf: "Next on the pile."
+    server: "Always on, and I can reach it from my phone.", tldr: "From my inbox to an answer.", alumni: "One program, many paths.", yatra: "My group: 21 people from 8 states, with no first language in common.", open: "Circles are people, squares are AI agents. One plan for both.", shelf: "Next on the pile."
   };
   var PHOTO = {
     turn: ["skyline", "Chicago, seen from campus.", "Lake Michigan under summer clouds with the Chicago skyline on the horizon"],
