@@ -2,458 +2,416 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src https://calendar.google.com https://calendar.app.google; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="index, follow, noai, noimageai" />
+  <meta name="copyright" content="Sai Suprabath Chadalavada. All rights reserved." />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Sai Suprabath Chadalavada</title>
+  <meta name="description" content="I learn how things work, then make them work better. Pharma operations, then products and AI agents, and life outside work. Follow the line." />
   <link rel="canonical" href="https://saisuprabath.com/" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sai Suprabath Chadalavada — Operations & Industry 4.0</title>
-  <meta name="description" content="Sai Suprabath Chadalavada — Operational Excellence, Industry 4.0 & Program Management. Pharma GMP + smart-manufacturing + Northwestern MEM." />
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://saisuprabath.com/" />
+  <meta property="og:title" content="Sai Suprabath Chadalavada" />
+  <meta property="og:description" content="I learn how things work, then make them work better." />
+  <meta property="og:image" content="https://saisuprabath.com/preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="fonts/display.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <!-- Grain / texture overlay -->
-  <div class="grain" aria-hidden="true"></div>
+<body class="plain">
+  <canvas id="line" aria-hidden="true"></canvas>
 
-  <!-- Floating playful shapes -->
-  <div class="blobs" aria-hidden="true">
-    <span class="blob blob--coral"></span>
-    <span class="blob blob--teal"></span>
-    <span class="blob blob--yellow"></span>
-  </div>
-
-  <!-- ============ NAV ============ -->
-  <header class="nav" id="nav">
-    <a href="#top" class="nav__brand">
-      <span class="nav__dot"></span> SSC<span class="nav__brand-x">/</span>
-    </a>
-    <nav class="nav__links" id="navLinks">
-      <a href="#about">About</a>
-      <a href="#reading">Reading</a>
-      <a href="#stats">Impact</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#dashboards">Dashboards</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact" class="nav__cta">Say hi</a>
+  <header class="top">
+    <a class="name" href="#home">Sai Suprabath<i> Chadalavada</i></a>
+    <nav aria-label="Quick links">
+      <a href="#hello">Book<i> a time</i></a>
+      <a href="Sai_Suprabath_Chadalavada_CV.pdf" download><i>Download </i>CV</a>
+      <button id="plain" type="button" aria-pressed="false"><i>Read as a </i>page</button>
     </nav>
-    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
   </header>
 
-  <main id="top">
-
-    <!-- ============ HERO / ABOUT ============ -->
-    <section class="hero" id="about">
-      <div class="hero__tag reveal">
-        <span class="ping"></span> Open to roles · Graduating Dec 2026
+  <main>
+    <section class="home" id="home">
+      <div data-loop="0">
+        <p class="hi">Hi, I'm Suprabath. This is my life so far, in one line.</p>
+        <h1>I learn how things work, then make them work better.</h1>
       </div>
-
-      <h1 class="hero__title reveal">
-        Hi, I'm <span class="hl hl--coral">Sai</span>.<br />
-        I turn messy operations into<br />
-        <span class="hl hl--teal">measurable wins.</span>
-      </h1>
-
-      <p class="hero__lede reveal">
-        Operational Excellence &amp; Industry 4.0 program manager with 3+ years driving
-        <strong>$50M+</strong> of manufacturing impact at Dr.&nbsp;Reddy's Laboratories — now finishing a
-        <strong>Master of Engineering Management at Northwestern</strong>. I live where pharma GMP,
-        smart manufacturing, and data meet.
-      </p>
-
-      <div class="hero__cta reveal">
-        <a class="btn btn--primary" href="Sai_Suprabath_Chadalavada_Resume.pdf" download>
-          ↓ Download résumé
-        </a>
-        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      <div data-loop="1" class="second" hidden>
+        <p class="hi">Same line, turned over.</p>
+        <p class="h1">What I teach, read and play when work is done.</p>
       </div>
-
-      <div class="hero__socials reveal">
-        <a href="https://www.linkedin.com/in/suprabathcs" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="https://github.com/SaiSuprabath" target="_blank" rel="noopener">GitHub ↗</a>
-        <a href="mailto:saichadalavada2027@u.northwestern.edu">Email ↗</a>
+      <div class="go">
+        <button id="start" class="btn" type="button">Follow the line</button>
+        <button id="quick" class="btn quiet" type="button">I have one minute</button>
+        <button id="over" class="btn quiet" type="button">Life outside work</button>
       </div>
     </section>
+    <div id="labels"></div>
 
-    <!-- ============ READING SHELF ============ -->
-    <section class="reading" id="reading">
-      <div class="reading__head">
-        <h2 class="section-eyebrow">📚 Learning in public</h2>
-        <p class="reading__sub">Books &amp; articles I'm reading, with a line on why they stuck. <span id="readingCount"></span></p>
-      </div>
-      <!-- Cards are rendered from reading.js — edit that file to add entries. -->
-      <div class="shelf" id="shelf" aria-label="Reading list, newest first">
-        <p class="shelf__empty" id="shelfEmpty">No entries yet — add some in <code>reading.js</code>.</p>
-      </div>
-    </section>
-
-    <!-- ============ STATS / IMPACT ============ -->
-    <section class="stats" id="stats">
-      <h2 class="section-eyebrow">The numbers I'm proud of</h2>
-      <div class="stats__grid">
-        <div class="stat reveal">
-          <span class="stat__num" data-target="3" data-prefix="$" data-suffix="M">$0M</span>
-          <span class="stat__label">OPEX reduction targeted via Lean Autonomation</span>
-        </div>
-        <div class="stat reveal">
-          <span class="stat__num" data-target="90" data-suffix="%">0%</span>
-          <span class="stat__label">Defect-rate reduction (1.78% → 0.17%) on a critical line</span>
-        </div>
-        <div class="stat reveal">
-          <span class="stat__num" data-target="500" data-suffix="K">0K</span>
-          <span class="stat__label">Manual touchpoints eliminated via MES-HVAC RPA</span>
-        </div>
-        <div class="stat reveal">
-          <span class="stat__num" data-target="53" data-suffix="K">0K</span>
-          <span class="stat__label">FTE effort-hours saved &amp; delivered</span>
-        </div>
-        <div class="stat reveal">
-          <span class="stat__num" data-target="99" data-suffix="%">0%</span>
-          <span class="stat__label">Schedule adherence on a $12M capex program</span>
-        </div>
-        <div class="stat reveal">
-          <span class="stat__num" data-target="50" data-suffix="%">0%</span>
-          <span class="stat__label">Production-capacity increase across 20 SKUs</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ EXPERIENCE & EDUCATION ============ -->
-    <section class="experience" id="experience">
-      <h2 class="section-title">Where I've <span class="hl hl--coral">been</span></h2>
-
-      <div class="timeline">
-        <article class="tl-item reveal">
-          <div class="tl-item__dot"></div>
-          <div class="tl-item__meta">
-            <span class="tl-item__date">Aug 2023 – Aug 2025</span>
-            <span class="tl-item__tag tag--work">Work</span>
-          </div>
-          <h3>Operations Program Manager</h3>
-          <p class="tl-item__org">Dr. Reddy's Laboratories · India</p>
+    <article class="stop" id="energy" data-s="0.075" data-name="Energy">
+      <div class="say">
+        <h2>708 meters, one picture</h2>
+        <p>My first job after mechanical engineering. We connected 708 meters and 22 flow devices so a pharma plant could watch its energy use as it happened. <b>Utility use fell 8%.</b></p>
+        <details><summary>More</summary>
           <ul>
-            <li>Coordinated a 19-idea Lean Autonomation program — on track for <strong>380K effort-hour savings</strong> and <strong>$3M OPEX reduction</strong>.</li>
-            <li>Ran the ZERO_BAD TPM initiative (5S, HIRA, FMEA, centerlining) → <strong>90% defect-rate reduction</strong>, zero safety incidents.</li>
-            <li>Spearheaded Industry 4.0 digitization — RPA + QR DigiLabel — <strong>$100K+ savings</strong>, zero GMP audit findings across 6 sites.</li>
-            <li>Owned a <strong>$12M capex</strong> equipment install across 20 SKUs at 99% schedule adherence.</li>
-          </ul>
-        </article>
+            <li>Technical Trainee, ACE Leadership Program, Dr. Reddy's Laboratories, August 2022 to July 2023.</li>
+            <li>I first joined as an intern in the utilities team, working on energy audits, in January 2022.</li>
+            <li>Mapped value streams and removed bottlenecks, which saved 15 operational days a year.</li>
+          </ul></details>
+        <p class="link" data-to="arkaease">Watching energy here is where that idea began.</p>
+      </div>
+      <div class="toy" id="toy-energy"></div>
+    </article>
 
-        <article class="tl-item reveal">
-          <div class="tl-item__dot"></div>
-          <div class="tl-item__meta">
-            <span class="tl-item__date">Aug 2022 – Jul 2023</span>
-            <span class="tl-item__tag tag--work">Work</span>
-          </div>
-          <h3>Technical Trainee — ACE Leadership Program</h3>
-          <p class="tl-item__org">Dr. Reddy's Laboratories · India</p>
+    <article class="stop" id="translator" data-s="0.16" data-name="Translator">
+      <div class="say">
+        <h2>Speaking both languages</h2>
+        <p>The shop floor talks about problems. The data team talks about tables. I was the youngest person to work between them as a DnA (data and analytics) Business Translator, and <b>Dr. Reddy's gave me an award for it</b>.</p>
+        <details><summary>More</summary>
           <ul>
-            <li>Implemented a digital energy monitoring system (708 meters, 22 flow devices) → <strong>8% utility reduction</strong>, contributing to ISO 50001:2018.</li>
-            <li>Ran VSM and process analysis cutting cycle time — saving <strong>15 operational days a year</strong>.</li>
-          </ul>
-        </article>
+            <li>Interviewed the people who use a plant dashboard, then wrote the requirements for the data and design teams rebuilding it.</li>
+            <li>Turned insights from a model with 99.43% predictive accuracy into changes on the line.</li>
+            <li>Also certified as a Digital Ninja 3.0 at Dr. Reddy's, December 2022.</li>
+          </ul></details>
+        <p class="link" data-to="agents">I still do this, between customers and AI agents.</p>
+      </div>
+      <div class="toy" id="toy-translator"></div>
+    </article>
 
-        <article class="tl-item reveal">
-          <div class="tl-item__dot"></div>
-          <div class="tl-item__meta">
-            <span class="tl-item__date">Sept 2025 – Dec 2026</span>
-            <span class="tl-item__tag tag--edu">Education</span>
-          </div>
-          <h3>Master of Engineering Management</h3>
-          <p class="tl-item__org">Northwestern University · Evanston, IL · GPA 3.8</p>
+    <article class="stop" id="defects" data-s="0.225" data-name="Defects">
+      <div class="say">
+        <h2>From 18 defects to 2</h2>
+        <p>On one critical packaging line, about 18 of every 1,000 units had a defect. A program of 64 maintenance activities brought that down to <b>about 2 in 1,000</b>, with no safety incidents.</p>
+        <details><summary>More</summary>
           <ul>
-            <li>Operations, Supply Chain &amp; Project Management focus. TA for Project Management and Marketing Analytics.</li>
-            <li>Coursework: AI in Manufacturing, Machine Learning, Applied Statistics, Product Management.</li>
-          </ul>
-        </article>
-
-        <article class="tl-item reveal">
-          <div class="tl-item__dot"></div>
-          <div class="tl-item__meta">
-            <span class="tl-item__date">Aug 2018 – May 2022</span>
-            <span class="tl-item__tag tag--edu">Education</span>
-          </div>
-          <h3>B.Tech, Mechanical Engineering</h3>
-          <p class="tl-item__org">Birla Institute of Technology, Mesra · India · GPA 3.6</p>
-        </article>
+            <li>The measured defect rate went from 1.78% to 0.17%, a 90% drop.</li>
+            <li>Used 5S, Kaizen, FMEA and centerlining, and finished every root cause analysis.</li>
+            <li>Operations Program Manager, Dr. Reddy's Laboratories, August 2023 to August 2025.</li>
+          </ul></details>
+        <p class="link" data-to="ideas">One line first, then a whole portfolio.</p>
       </div>
-    </section>
+      <div class="toy" id="toy-defects"></div>
+    </article>
 
-    <!-- ============ PROJECTS ============ -->
-    <section class="projects" id="projects">
-      <h2 class="section-title">Things I've <span class="hl hl--teal">built</span></h2>
-
-      <div class="proj-grid">
-        <article class="proj tilt reveal">
-          <div class="proj__top">
-            <span class="proj__kicker">Multi-agent AI</span>
-            <span class="proj__arrow">↗</span>
-          </div>
-          <h3>NexusLogisticsAI</h3>
-          <p>A multi-agent supply-chain intelligence system that predicts real-time shipment ETAs from weather, port congestion, geopolitical and supplier signals — surfacing early risk alerts with confidence-based predictions.</p>
-          <div class="proj__tags">
-            <span>Agentic AI</span><span>Supply Chain</span><span>Risk</span>
-          </div>
-        </article>
-
-        <article class="proj tilt reveal">
-          <div class="proj__top">
-            <span class="proj__kicker">Product · Energy</span>
-            <span class="proj__arrow">↗</span>
-          </div>
-          <h3>ArkaEase</h3>
-          <p>An AI-powered energy-automation platform with dynamic pricing. Owned product definition end-to-end — MRD/PRD, user research, unit economics (LTV:CAC 12.8:1) and GTM strategy.</p>
-          <div class="proj__tags">
-            <span>Product</span><span>GTM</span><span>Energy</span>
-          </div>
-        </article>
-
-        <article class="proj tilt reveal">
-          <div class="proj__top">
-            <span class="proj__kicker">ML · Manufacturing</span>
-            <span class="proj__arrow">↗</span>
-          </div>
-          <h3>Golden Tunnel Model</h3>
-          <p>Ensemble ML (XGBoost, Boruta, Random Forest) predicting outcomes for high-throughput molecules at <strong>99.43% accuracy</strong> — bridging data science and the shop floor.</p>
-          <div class="proj__tags">
-            <span>XGBoost</span><span>Predictive</span><span>Pharma</span>
-          </div>
-        </article>
+    <article class="stop" id="label" data-s="0.315" data-name="The label">
+      <div class="say">
+        <h2>The label nobody asked for</h2>
+        <p>Equipment status lived on manual stickers. I replaced them with one permanent QR label that updates itself when the job is done. <b>It spread to 6 sites.</b></p>
+        <details><summary>More</summary>
+          <ul>
+            <li>Saved more than $100K and 17,340 hours, with zero GMP audit findings.</li>
+            <li>Nobody assigned it. Many people doubted it, and operators came to trust it because it was simple.</li>
+          </ul></details>
+        <p class="link" data-to="less">The same rule: if it's still complicated, it isn't finished.</p>
       </div>
-    </section>
+      <div class="toy" id="toy-label"></div>
+    </article>
 
-    <!-- ============ DASHBOARDS ============ -->
-    <section class="dashboards" id="dashboards">
-      <div class="dash__head">
-        <h2 class="section-title">Dashboards I <span class="hl hl--coral">live in</span></h2>
-        <p class="dash__sub">
-          KPI cockpits for plant visibility, OEE, and RCA — built in Power BI, SQL &amp; Excel.
-          The featured cockpit below is an <em>anonymized, representative</em> consulting case.
-        </p>
+    <article class="stop" id="ideas" data-s="0.41" data-name="19 ideas">
+      <div class="say">
+        <h2>Nineteen ideas, one plan</h2>
+        <p>I coordinated 19 Lean projects as a single portfolio. The first four gave people back <b>53,000 hours</b>.</p>
+        <details><summary>More from Dr. Reddy's</summary>
+          <ul>
+            <li>Designed and piloted a link between HVAC and production systems that removed 500K manual touchpoints in the pilot.</li>
+            <li>Supported a $12M equipment installation across 20 products: 99% on schedule, 50% more capacity.</li>
+            <li>Raised plan-vs-actual adherence 20% with Power BI, SQL and Excel dashboards.</li>
+            <li>Best Innovator Award, Dr. Reddy's.</li>
+          </ul></details>
+        <p class="link" data-to="less">This is the Lean thinking I later brought to AI.</p>
       </div>
+      <div class="toy" id="toy-ideas"></div>
+    </article>
 
-      <!-- Flagship: Streamliners Consulting cockpit (anonymized / representative) -->
-      <article class="flagship dash-card reveal">
-        <header class="flagship__bar">
-          <div class="flagship__title">
-            <span class="flagship__brand">Streamliners Consulting</span>
-            <span class="flagship__name">Operations Improvement Cockpit</span>
-          </div>
-          <div class="flagship__meta">
-            <span class="flagship__client">Client: Global Pharma Manufacturer</span>
-            <span class="flagship__safe">anonymized · representative</span>
-          </div>
-        </header>
-
-        <div class="flagship__kpis">
-          <div class="fk"><b class="count" data-target="86" data-suffix="%">0%</b><small>OEE (↑ from 71%)</small></div>
-          <div class="fk"><b class="count" data-target="88" data-suffix="%">0%</b><small>Defect rate ↓</small></div>
-          <div class="fk"><b class="count" data-target="50" data-suffix="K+">0K+</b><small>Effort hours saved</small></div>
-          <div class="fk"><b class="count" data-target="99" data-suffix="%">0%</b><small>Schedule adherence</small></div>
-        </div>
-
-        <div class="flagship__panels">
-          <!-- OEE gauge -->
-          <div class="fpanel">
-            <span class="fpanel__cap">Overall Equipment Effectiveness</span>
-            <div class="gauge" data-value="86">
-              <svg viewBox="0 0 120 70">
-                <path class="gauge__track" d="M10 65 A50 50 0 0 1 110 65" />
-                <path class="gauge__fill" d="M10 65 A50 50 0 0 1 110 65" />
-              </svg>
-              <span class="gauge__num">0%</span>
-              <span class="gauge__cap">OEE</span>
-            </div>
-          </div>
-
-          <!-- Defect trend -->
-          <div class="fpanel">
-            <span class="fpanel__cap">Defect rate — 12-week trend</span>
-            <div class="line-chart">
-              <svg viewBox="0 0 200 80" preserveAspectRatio="none">
-                <polyline class="line-chart__line" points="0,12 18,18 40,15 70,34 95,40 120,55 150,60 175,68 200,72" />
-              </svg>
-            </div>
-            <span class="fpanel__note">1.8% → 0.2% over the engagement</span>
-          </div>
-
-          <!-- RPA savings bars -->
-          <div class="fpanel">
-            <span class="fpanel__cap">Automation savings by workstream</span>
-            <div class="bars">
-              <span style="--h:50%"></span><span style="--h:72%"></span>
-              <span style="--h:38%"></span><span style="--h:88%"></span>
-              <span style="--h:64%"></span><span style="--h:100%"></span>
-            </div>
-          </div>
-        </div>
-
-        <!-- RCA 7-step ladder -->
-        <div class="ladder" data-done="7">
-          <span class="ladder__cap">7-Step RCA Ladder · closure</span>
-          <div class="ladder__steps">
-            <span data-step="1">Define</span>
-            <span data-step="2">Measure</span>
-            <span data-step="3">Contain</span>
-            <span data-step="4">Root cause</span>
-            <span data-step="5">Corrective</span>
-            <span data-step="6">Verify</span>
-            <span data-step="7">Sustain</span>
-          </div>
-        </div>
-      </article>
-
-      <p class="dash__minihead">Other cockpits I've built</p>
-      <div class="dash-grid">
-        <!-- Card 1: OEE -->
-        <article class="dash-card reveal">
-          <header class="dash-card__bar">
-            <span>Plant Visibility · OEE</span><span class="dash-card__live">● live</span>
-          </header>
-          <div class="dash-card__body">
-            <div class="gauge" data-value="86">
-              <svg viewBox="0 0 120 70">
-                <path class="gauge__track" d="M10 65 A50 50 0 0 1 110 65" />
-                <path class="gauge__fill" d="M10 65 A50 50 0 0 1 110 65" />
-              </svg>
-              <span class="gauge__num">0%</span>
-              <span class="gauge__cap">OEE</span>
-            </div>
-            <div class="bars">
-              <span style="--h:60%"></span><span style="--h:80%"></span>
-              <span style="--h:45%"></span><span style="--h:90%"></span>
-              <span style="--h:70%"></span><span style="--h:100%"></span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 2: RCA -->
-        <article class="dash-card reveal">
-          <header class="dash-card__bar">
-            <span>7-Step RCA Ladder</span><span class="dash-card__live">● live</span>
-          </header>
-          <div class="dash-card__body dash-card__body--col">
-            <div class="kpi-row">
-              <div class="kpi"><b>20%</b><small>Plan vs Actual ↑</small></div>
-              <div class="kpi"><b>100%</b><small>RCA complete</small></div>
-            </div>
-            <div class="line-chart">
-              <svg viewBox="0 0 200 70" preserveAspectRatio="none">
-                <polyline class="line-chart__line" points="0,55 33,48 66,52 100,30 133,34 166,18 200,10" />
-              </svg>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 3: Energy -->
-        <article class="dash-card reveal">
-          <header class="dash-card__bar">
-            <span>Energy Monitoring</span><span class="dash-card__live">● live</span>
-          </header>
-          <div class="dash-card__body dash-card__body--col">
-            <div class="kpi-row">
-              <div class="kpi"><b>708</b><small>meters</small></div>
-              <div class="kpi"><b>8%</b><small>utility ↓</small></div>
-              <div class="kpi"><b>22</b><small>flow devices</small></div>
-            </div>
-            <div class="donut" data-value="92">
-              <svg viewBox="0 0 80 80">
-                <circle class="donut__track" cx="40" cy="40" r="32" />
-                <circle class="donut__fill" cx="40" cy="40" r="32" />
-              </svg>
-              <span class="donut__num">0%</span>
-            </div>
-          </div>
-        </article>
+    <article class="stop" id="turn" data-s="0.5" data-name="The turn">
+      <div class="say">
+        <h2>The turn</h2>
+        <p>In 2025 I moved to Chicago for a Master of Engineering Management at Northwestern. I arrived from operations and <b>left working on AI</b>.</p>
+        <ul class="wins">
+          <li><b>Turing Frontier Fellow, inaugural cohort</b>Fewer than 4% of 13,000+ applicants were selected.</li>
+          <li><b>PMI Dr. Harold Kerzner Scholar, 2026</b>For aspiring leaders in project management.</li>
+          <li><b>Third place, PMI Chicagoland Case Competition</b></li>
+        </ul>
+        <details><summary>More</summary>
+          <ul>
+            <li>September 2025 to December 2026, GPA 3.8.</li>
+            <li>Teaching assistant for three courses, with professors Mark Werwath, Vijay Viswanathan and John Rogers.</li>
+            <li>Before that: B.Tech in Mechanical Engineering, Birla Institute of Technology, Mesra, 2018 to 2022.</li>
+          </ul></details>
+        <p class="link" data-to="plans">I also helped teach there.</p>
       </div>
-    </section>
+      <div class="toy me"><img src="img/me.webp" width="744" height="904" alt="Suprabath, smiling, in a navy blazer and light blue shirt" /></div>
+    </article>
 
-    <!-- ============ SKILLS ============ -->
-    <section class="skills" id="skills">
-      <h2 class="section-title">My <span class="hl hl--teal">toolkit</span></h2>
-
-      <div class="skills__cols">
-        <div class="skill-col reveal">
-          <h3>Operating systems <span>(the human kind)</span></h3>
-          <div class="chips">
-            <span>Lean Six Sigma (GB)</span><span>DMAIC</span><span>TPM</span><span>5S</span>
-            <span>VSM</span><span>Kaizen</span><span>ECRS</span><span>FMEA / PFMEA</span>
-            <span>Vertical Start-Up</span><span>SMED</span><span>Design Thinking</span>
-          </div>
-        </div>
-
-        <div class="skill-col reveal">
-          <h3>Program &amp; product</h3>
-          <div class="chips">
-            <span>Program Management</span><span>Capital Projects</span><span>ROI Modeling</span>
-            <span>Capacity Planning</span><span>Stakeholder Alignment</span><span>MRD / PRD</span>
-            <span>User Research</span><span>GTM Strategy</span><span>Unit Economics</span>
-          </div>
-        </div>
-
-        <div class="skill-col reveal">
-          <h3>Tools &amp; data</h3>
-          <div class="chips">
-            <span>Power BI</span><span>Tableau</span><span>SQL</span><span>Python</span>
-            <span>Advanced Excel / VBA</span><span>Minitab</span><span>MS Project</span>
-            <span>Jira</span><span>Smartsheet</span><span>AutoCAD</span><span>Agentic AI</span>
-          </div>
-        </div>
-
-        <div class="skill-col reveal">
-          <h3>Domains</h3>
-          <div class="chips">
-            <span>GMP Manufacturing</span><span>FDA-Regulated</span><span>Industry 4.0</span>
-            <span>Supply Chain</span><span>Predictive Analytics</span><span>Energy / ISO 50001</span>
-          </div>
-        </div>
+    <article class="stop" id="arkaease" data-s="0.553" data-name="ArkaEase">
+      <div class="say">
+        <h2>Let the house watch the price</h2>
+        <p>When electricity prices change by the hour, someone has to keep checking them. I designed <b>ArkaEase</b>, an app that heats the home and charges the car when power is cheap.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>I interviewed users, then wrote the market and product requirements.</li>
+            <li>The users' rule shaped the design: comfort first, savings second.</li>
+            <li>Worked out the unit economics (LTV to CAC of 12.8 to 1) and the launch plan.</li>
+          </ul></details>
+        <p class="link" data-to="energy">It started with 708 meters.</p>
       </div>
+      <div class="toy" id="toy-arkaease"></div>
+    </article>
 
-      <div class="certs reveal">
-        <span class="certs__label">Certifications</span>
-        <span>LSS Green Belt</span><span>RPA — Blue Prism</span><span>ML — Stanford/Coursera</span>
-        <span>PM — Google</span><span>Product — IIBA</span><span class="certs__prog">PMP (in progress · Oct 2026)</span>
+    <article class="stop" id="nexus" data-s="0.6" data-name="Nexus">
+      <div class="say">
+        <h2>When will it really arrive?</h2>
+        <p>Tracking pages tell you where a shipment is. Over a winter break I built a first version of <b>NexusLogisticsAI</b>, where eight AI agents work out when it will get there, and how sure they are.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>Five agents each watch one cause of delay. One combines them, one predicts the arrival, and one looks for a better route.</li>
+            <li>It led me to the decision44 conference in Chicago, where I trained on project44's platform and met people building this at scale.</li>
+          </ul></details>
+        <p class="link" data-to="agents">My first team of agents.</p>
       </div>
-    </section>
+      <div class="toy" id="toy-nexus"></div>
+    </article>
 
-    <!-- ============ CONTACT ============ -->
-    <section class="contact" id="contact">
-      <div class="contact__inner">
-        <div class="contact__copy">
-          <h2 class="section-title">Let's <span class="hl hl--coral">talk</span></h2>
-          <p>Hiring for ops excellence, Industry 4.0, or program management? Or just want to nerd out about lean and AI? Drop a note.</p>
-          <a class="contact__email" href="mailto:saichadalavada2027@u.northwestern.edu">saichadalavada2027@u.northwestern.edu</a>
-          <p class="contact__loc">📍 Chicago, IL · open to relocation</p>
-        </div>
-
-        <div class="contact__form contact__card">
-          <p class="contact__card-title">Fastest way to reach me</p>
-          <p>Email lands straight in my inbox. I usually reply within a day or two.</p>
-          <a class="btn btn--primary btn--full" href="mailto:saichadalavada2027@u.northwestern.edu?subject=Hello%20from%20your%20portfolio">Email me →</a>
-          <a class="btn btn--full contact__alt" href="https://www.linkedin.com/in/suprabathcs" target="_blank" rel="noopener">Message on LinkedIn ↗</a>
-        </div>
+    <article class="stop" id="agents" data-s="0.645" data-name="AI agents">
+      <div class="say">
+        <h2>Same question, same answer?</h2>
+        <p>At Transform SR (Sears), AI agents handle live calls and chats. I built tests that <b>check a rebuilt assistant against the old one</b> before it goes out.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>Forward Deployed Engineer intern, Agentic AI Systems, August 2026 to now.</li>
+            <li>Review live calls and chats, and turn repeated failures into fixes for engineering.</li>
+            <li>Coordinate task tracking for six engineers across model fine-tuning, chatbot and agent-platform work.</li>
+          </ul></details>
+        <p class="link" data-to="defects">It's quality control again, for conversations this time.</p>
       </div>
-    </section>
+      <div class="toy" id="toy-agents"></div>
+    </article>
+
+    <article class="stop" id="less" data-s="0.69" data-name="Less first">
+      <div class="say">
+        <h2>Simplify first, automate last</h2>
+        <p>Automating a messy process gives you a faster mess. I created <b>ECRS-Agentic</b>: clean up the work in four moves, then hand what's left to an AI agent.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>ECRS stands for eliminate, combine, rearrange and simplify. It comes from Lean manufacturing.</li>
+            <li>I presented it to leadership at Transform SR.</li>
+          </ul></details>
+        <p class="link" data-to="label">I learned this from a sticker.</p>
+      </div>
+      <div class="toy" id="toy-less"></div>
+    </article>
+
+    <article class="stop" id="server" data-s="0.735" data-name="Home server">
+      <div class="say">
+        <h2>An old laptop gets a second life</h2>
+        <p>My 2018 laptop was sitting unused. Now it's a private server running <b>its own small language model</b> and the apps I build on it, with no paid AI service.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>Llama 3.2 3B and an embedding model, running on a 4 GB graphics card.</li>
+            <li>Locked down with SSH keys and a firewall, and reachable from anywhere through a private network.</li>
+            <li>I had no coding background when I started.</li>
+          </ul></details>
+        <p class="link" data-to="tldr">The first app I built on it.</p>
+      </div>
+      <div class="toy" id="toy-server"></div>
+    </article>
+
+    <article class="stop" id="tldr" data-s="0.785" data-name="TLDR archive">
+      <div class="say">
+        <h2>A newsletter I can ask</h2>
+        <p>The TLDR newsletter reaches me every morning. I built an archive that collects its stories, <b>searches them by meaning</b> and answers questions with sources.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>Runs on my home server and installs on my phone, with a daily notification.</li>
+            <li>Python, FastAPI, SQLite and a local language model.</li>
+            <li>If nothing in the archive is close enough, it doesn't guess.</li>
+          </ul></details>
+        <p class="link" data-to="alumni">The same search idea, used for people.</p>
+      </div>
+      <div class="toy" id="toy-tldr"></div>
+    </article>
+
+    <article class="stop" id="alumni" data-s="0.85" data-name="Alumni map">
+      <div class="say">
+        <h2>Find someone who's been there</h2>
+        <p>Students often search for a job without knowing who already does it. I'm building a map that puts <b>the closest alumni nearest to you</b>, and shows the path each one took.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>In progress, for the Northwestern MEM program.</li>
+            <li>Next on the same server: a small team of AI agents, built on Paperclip, that use my own model for everyday work.</li>
+          </ul></details>
+        <p class="link" data-to="turn">Made for the program that turned my own path.</p>
+      </div>
+      <div class="toy" id="toy-alumni"></div>
+    </article>
+
+    <article class="stop" id="hello" data-s="0.93" data-name="Hello">
+      <div class="say">
+        <h2>Say hello</h2>
+        <p>If you have something complicated that should be simple, I'd like to hear about it.</p>
+        <ul class="ways">
+          <li><a href="mailto:saichadalavada2027@u.northwestern.edu">saichadalavada2027@u.northwestern.edu</a></li>
+          <li><a href="https://www.linkedin.com/in/suprabathcs" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/SaiSuprabath" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="Sai_Suprabath_Chadalavada_CV.pdf" download>Download my full CV</a></li>
+        </ul>
+      </div>
+      <div class="toy" id="toy-hello"></div>
+    </article>
+    <h2 class="part">Outside work</h2>
+
+    <article class="stop" id="plans" data-w="1" data-s="0.085" data-name="Project plans">
+      <div class="say">
+        <h2>Teaching the plan</h2>
+        <p>In winter 2026 I was the teaching assistant for Project Management, with <b>Prof. Mark Werwath</b>, who directs the engineering management program.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>Taught project planning, risk and schedule control in MS Project.</li>
+            <li>Graded case studies and schedules, and helped bring in guest speakers.</li>
+          </ul></details>
+        <p class="link" data-to="open">Then I built these ideas into software.</p>
+      </div>
+      <div class="toy" id="toy-plans"></div>
+    </article>
+
+    <article class="stop" id="customers" data-w="1" data-s="0.16" data-name="Customers">
+      <div class="say">
+        <h2>Asking customers the right way</h2>
+        <p>In spring 2026 I was a teaching assistant for Marketing Analytics, with <b>Prof. Vijay Viswanathan</b>. Students design surveys, then use statistics to find out what the answers mean.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>Mentored students on product strategy and on making decisions from data.</li>
+          </ul></details>
+        <p class="link" data-to="translator">People first, then the data.</p>
+      </div>
+      <div class="toy" id="toy-customers"></div>
+    </article>
+
+    <article class="stop" id="wearables" data-w="1" data-s="0.232" data-name="Wearables">
+      <div class="say">
+        <h2>Sensors that stick to skin</h2>
+        <p>In spring 2026 I was a teaching assistant for Consulting for Wearable Technology, with <b>Prof. John Rogers</b>, whose institute makes soft electronics for the body.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>Taught together with Prof. Mark Werwath and Prof. Roozbeh Ghaffari.</li>
+            <li>Student teams work with real companies on how to take a new sensor to market.</li>
+            <li>They weigh the technology, the market and the patents together.</li>
+          </ul></details>
+        <p class="link" data-to="energy">I began with meters on machines.</p>
+      </div>
+      <div class="toy" id="toy-wearables"></div>
+    </article>
+
+    <article class="stop" id="open" data-w="1" data-s="0.335" data-name="GitHub">
+      <div class="say">
+        <h2>Code you can look inside</h2>
+        <p>What I can share is on <b>GitHub</b>. The newest is a project manager for teams where people and AI agents work side by side.</p>
+        <details><summary>More</summary>
+          <ul>
+            <li>Built as two plugins for Paperclip, an open-source platform for running teams of AI agents.</li>
+            <li>My TLDR archive is private for now.</li>
+          </ul></details>
+        <p class="link" data-to="plans">It uses the same critical path I helped teach.</p>
+      </div>
+      <div class="toy" id="toy-open"></div>
+    </article>
+
+    <article class="stop" id="shelf" data-w="1" data-s="0.415" data-name="Shelf">
+      <div class="say">
+        <h2>On my shelf</h2>
+        <p>Books and articles that I've read or am reading. Pull one out.</p>
+        <p class="link" data-to="ideas">The Goal is about exactly this kind of problem.</p>
+      </div>
+      <div class="toy" id="toy-shelf"></div>
+    </article>
+
+    <article class="stop" id="tabletennis" data-w="1" data-s="0.56" data-name="Table tennis">
+      <div class="say">
+        <h2>No time to overthink</h2>
+        <p>In <b>table tennis</b> the ball is back before you've finished thinking about the last shot. How long can you keep a rally going?</p>
+        <p class="link" data-to="badminton">Now the slower one. Sometimes.</p>
+      </div>
+      <div class="toy" id="toy-tabletennis"></div>
+    </article>
+
+    <article class="stop" id="badminton" data-w="1" data-s="0.62" data-name="Badminton">
+      <div class="say">
+        <h2>It leaves fast, then stops</h2>
+        <p>A <b>badminton</b> shuttle flies off the racket and then almost brakes in the air. You have to learn to hit it harder than feels right.</p>
+        <p class="link" data-to="tabletennis">Or try the faster table.</p>
+      </div>
+      <div class="toy" id="toy-badminton"></div>
+    </article>
+
+    <article class="stop" id="outside" data-w="1" data-s="0.68" data-name="Outside">
+      <div class="say">
+        <h2>Long walks, no agenda</h2>
+        <p>I <b>hike</b> when there's a weekend and walk by Lake Michigan when there's an hour. This Thanksgiving a group of us went to Cuyahoga Valley in Ohio.</p>
+        <p class="link" data-to="turn">The lake came with the move.</p>
+      </div>
+      <div class="toy" id="toy-outside"></div>
+    </article>
+
+    <article class="stop" id="photos" data-w="1" data-s="0.736" data-name="Photography">
+      <div class="say">
+        <h2>Waiting for the light</h2>
+        <p>I like <b>photography</b> most when the weather is doing something. Fog, storms and the last ten minutes of sun do half the work.</p>
+        <p class="link" data-to="outside">Most of these began as a walk.</p>
+      </div>
+      <div class="toy" id="toy-photos"></div>
+    </article>
+
+    <article class="stop" id="movies" data-w="1" data-s="0.81" data-name="Movies">
+      <div class="say">
+        <h2>Why did they do that?</h2>
+        <p>I love <b>movies</b>, mostly for the people in them. I watch to work out why someone makes the choice they make.</p>
+        <p class="link" data-to="customers">It's the same question I ask about customers.</p>
+      </div>
+      <div class="toy" id="toy-movies"></div>
+    </article>
+
+    <article class="stop" id="beginner" data-w="1" data-s="0.875" data-name="Beginner">
+      <div class="say">
+        <h2>New at this</h2>
+        <p>Two things I'm learning from zero this winter: <b>swimming and the ukulele</b>. I learn the notes the Indian way, starting from Sa.</p>
+        <p class="link" data-to="server">I had no coding background either.</p>
+      </div>
+      <div class="toy" id="toy-beginner"></div>
+    </article>
+
+    <article class="stop" id="year" data-w="1" data-s="0.94" data-name="2027">
+      <div class="say">
+        <h2>Connecting the dots</h2>
+        <p>I'm a jack of all trades: operations, products, AI, teaching. I've come to like that. A <b>generalist</b> gets to see how the pieces fit.</p>
+        <p>In 2027 I'm adding a few more:</p>
+        <ul class="wins">
+          <li><b>Learn to fly a plane</b></li>
+          <li><b>Get good at photography</b></li>
+          <li><b>Play the ukulele</b></li>
+          <li><b>Speak with confidence</b></li>
+        </ul>
+        <p class="link" data-to="hello">Know a good flight instructor?</p>
+      </div>
+      <div class="toy" id="toy-year"></div>
+    </article>
   </main>
 
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
-    <span>© <span id="year"></span> Sai Suprabath Chadalavada</span>
-    <div class="footer__links">
-      <a href="https://www.linkedin.com/in/suprabathcs" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/SaiSuprabath" target="_blank" rel="noopener">GitHub</a>
-    </div>
-    <span class="footer__made">Built with too much coffee ☕</span>
-  </footer>
+  <nav class="bar" id="bar" aria-label="Stops">
+    <button id="prev" type="button"></button>
+    <div class="where"><div id="dots"></div><button id="out" type="button">See the whole loop</button></div>
+    <button id="next" type="button"></button>
+  </nav>
+  <p class="sr" id="live" aria-live="polite"></p>
 
+  <script src="settings.js"></script>
   <script src="reading.js"></script>
-  <script src="script.js"></script>
+  <script src="pics.js"></script>
+  <script src="toys.js"></script>
+  <script src="life.js"></script>
+  <script src="line.js"></script>
 </body>
 </html>

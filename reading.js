@@ -1,55 +1,102 @@
 /* =========================================================
-   READING LIST  —  this is the only file you edit to add entries.
-   ---------------------------------------------------------
-   HOW TO ADD AN ENTRY:
-   1. Copy one block below (from { to },).
-   2. Paste it at the TOP of the list (newest first is nicest,
-      but order doesn't matter — the site auto-sorts by date).
-   3. Fill in the fields. Keep "note" to 1–2 lines.
-   4. Save → commit → push. That's it.
+   READING LIST: the only file you edit to add entries.
+   Copy one line, change the text, save, commit.
 
-   FIELDS:
-     type   : "book"  or  "article"
+     type   : "book" or "article"
      title  : the title
-     author : author (book) or publication/source (article)
-     note   : 1–2 line takeaway — why it stuck
-     date   : "YYYY-MM-DD"  (used for sorting + the little date tag)
-     link   : (optional) URL — adds a "read it ↗" link on the card
+     author : who wrote it
+     note   : one line on what it's about, or why it stuck
+     status : "now" while you're reading it, "" when finished
+     link   : optional web address, adds a "read it" link
    ========================================================= */
 
 window.READING = [
-  // ----- examples below — replace these with your own -----
+  {
+    type: "book",
+    title: "AI Engineering",
+    author: "Chip Huyen",
+    note: "How to build real products on top of foundation models, from evaluation to deployment.",
+    status: "now",
+    link: ""
+  },
   {
     type: "book",
     title: "The Goal",
     author: "Eliyahu M. Goldratt",
-    note: "Theory of Constraints as a novel. Reframed how I think about bottlenecks vs. local efficiency.",
-    date: "2026-05-20",
+    note: "A novel about a failing plant that teaches one idea: find the bottleneck and fix that first.",
+    status: "",
     link: ""
   },
   {
     type: "article",
-    title: "Toyota Production System — the long view",
-    author: "Harvard Business Review",
-    note: "A reminder that lean is a culture, not a toolkit. Standard work first, tools second.",
-    date: "2026-05-12",
+    title: "The Effective Decision",
+    author: "Peter F. Drucker, HBR",
+    note: "Good decision-makers make few decisions, and work out what kind of problem they have before solving it.",
+    status: "",
     link: ""
   },
   {
     type: "book",
-    title: "The Lean Startup",
-    author: "Eric Ries",
-    note: "Build–measure–learn maps surprisingly well onto continuous-improvement loops on the shop floor.",
-    date: "2026-04-28",
+    title: "The Mom Test",
+    author: "Rob Fitzpatrick",
+    note: "How to ask customers about their life instead of your idea, so that even your mom can't lie to you.",
+    status: "",
     link: ""
   },
   {
     type: "book",
-    title: "The Lean Startup",
-    author: "Eric Ries",
-    note: "Build–measure–learn maps surprisingly well onto continuous-improvement loops on the shop floor.",
-    date: "2026-04-28",
+    title: "Critical Chain",
+    author: "Eliyahu M. Goldratt",
+    note: "The bottleneck idea applied to projects: why they run late even when every task has padding.",
+    status: "",
+    link: ""
+  },
+  {
+    type: "article",
+    title: "The Focused Leader",
+    author: "Daniel Goleman, HBR",
+    note: "Leadership as attention: on yourself, on other people, and on the wider world.",
+    status: "",
+    link: ""
+  },
+  {
+    type: "book",
+    title: "The Almanack of Naval Ravikant",
+    author: "Eric Jorgenson",
+    note: "Naval Ravikant's thinking on wealth, judgment and happiness, collected into one short book.",
+    status: "",
+    link: ""
+  },
+  {
+    type: "book",
+    title: "Good to Great",
+    author: "Jim Collins",
+    note: "A study of why some ordinary companies became great ones, starting with who is on the team.",
+    status: "",
+    link: ""
+  },
+  {
+    type: "book",
+    title: "Performing Under Pressure",
+    author: "Hendrie Weisinger & J.P. Pawliw-Fry",
+    note: "What pressure does to the way people think, and practical ways to handle it.",
+    status: "",
+    link: ""
+  },
+  {
+    type: "book",
+    title: "Grit",
+    author: "Angela Duckworth",
+    note: "The case that passion and perseverance over years matter more than raw talent.",
+    status: "",
+    link: ""
+  },
+  {
+    type: "book",
+    title: "The Right—and Wrong—Stuff",
+    author: "Carter Cast",
+    note: "Why talented people's careers stall, and the blind spots behind it.",
+    status: "",
     link: ""
   }
-  // ----- add new entries above this line -----
 ];
